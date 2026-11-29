@@ -2,6 +2,10 @@
   "name": "peasent-pearl",
   "compatibility_date": "2026-11-28",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "pleasantpearl.com", "custom_domain": true },
+    { "pattern": "www.pleasantpearl.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
